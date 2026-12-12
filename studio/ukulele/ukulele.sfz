@@ -1,0 +1,12 @@
+// ukulele: a tenor ukulele
+// built from FreePats Ukulele (CC0-1.0)
+// https://freepats.zenvoid.org/GuitarFamily/ukulele.html
+
+<region> sample=047-v127-r1.wav lokey=49 hikey=53 pitch_keycenter=47 volume=-4
+<region> sample=060-v127-r1.wav lokey=54 hikey=62 pitch_keycenter=60 volume=-10.84 tune=-5
+<region> sample=064-v127-r1.wav lokey=63 hikey=65 pitch_keycenter=64 volume=-7.71 tune=-2
+<region> sample=067-v127-r1.wav lokey=66 hikey=69 pitch_keycenter=67 volume=-7.81 tune=-1
+<region> sample=071-v127-r1.wav lokey=70 hikey=73 pitch_keycenter=71 volume=-6.71
+<region> sample=075-v127-r1.wav lokey=74 hikey=77 pitch_keycenter=75 volume=-5.74 tune=3
+<region> sample=079-v127-r1.wav lokey=78 hikey=81 pitch_keycenter=79 volume=-6.07 tune=6
+<region> sample=084-v127-r1.wav lokey=82 hikey=86 pitch_keycenter=84 volume=-9.02 tune=4

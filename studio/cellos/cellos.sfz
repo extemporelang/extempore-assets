@@ -1,0 +1,17 @@
+// cellos: a cello section, sustained with vibrato
+// built from VSCO 2 Community Edition (CC0-1.0)
+// https://github.com/sgossner/VSCO-2-CE
+
+<region> sample=036-v127-r1.wav lokey=36 hikey=38 pitch_keycenter=36 volume=-10.84
+<region> sample=040-v127-r1.wav lokey=39 hikey=41 pitch_keycenter=40 volume=-8.18
+<region> sample=043-v127-r1.wav lokey=42 hikey=45 pitch_keycenter=43 volume=-11.16
+<region> sample=047-v127-r1.wav lokey=46 hikey=48 pitch_keycenter=47 volume=-11
+<region> sample=050-v127-r1.wav lokey=49 hikey=51 pitch_keycenter=50 volume=-8.86
+<region> sample=053-v127-r1.wav lokey=52 hikey=55 pitch_keycenter=53 volume=-8.21
+<region> sample=057-v127-r1.wav lokey=56 hikey=58 pitch_keycenter=57 volume=-9.07
+<region> sample=060-v127-r1.wav lokey=59 hikey=62 pitch_keycenter=60 volume=-8.8
+<region> sample=064-v127-r1.wav lokey=63 hikey=65 pitch_keycenter=64 volume=-8.49
+<region> sample=067-v127-r1.wav lokey=66 hikey=69 pitch_keycenter=67 volume=-8.93
+<region> sample=071-v127-r1.wav lokey=70 hikey=72 pitch_keycenter=71 volume=-7.99
+<region> sample=074-v127-r1.wav lokey=73 hikey=75 pitch_keycenter=74 volume=-9.97
+<region> sample=077-v127-r1.wav lokey=76 hikey=77 pitch_keycenter=77 volume=-9.8

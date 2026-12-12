@@ -1,0 +1,16 @@
+// balafon: a balafon, traditional mallets
+// built from Versilian Community Sample Library (CC0-1.0)
+// https://github.com/sgossner/VCSL
+
+<region> sample=061-v082-r1.wav lokey=60 hikey=63 pitch_keycenter=61 lovel=1 hivel=82 volume=-4
+<region> sample=061-v127-r1.wav lokey=60 hikey=63 pitch_keycenter=61 lovel=83 hivel=127 volume=-4
+<region> sample=065-v082-r1.wav lokey=64 hikey=68 pitch_keycenter=65 lovel=1 hivel=82 volume=-4
+<region> sample=065-v127-r1.wav lokey=64 hikey=68 pitch_keycenter=65 lovel=83 hivel=127 volume=-4
+<region> sample=072-v082-r1.wav lokey=69 hikey=74 pitch_keycenter=72 lovel=1 hivel=82 volume=-4.96
+<region> sample=072-v127-r1.wav lokey=69 hikey=74 pitch_keycenter=72 lovel=83 hivel=127 volume=-4
+<region> sample=077-v082-r1.wav lokey=75 hikey=80 pitch_keycenter=77 lovel=1 hivel=82 volume=-7.82
+<region> sample=077-v127-r1.wav lokey=75 hikey=80 pitch_keycenter=77 lovel=83 hivel=127 volume=-4
+<region> sample=084-v082-r1.wav lokey=81 hikey=86 pitch_keycenter=84 lovel=1 hivel=82 volume=-5.8
+<region> sample=084-v127-r1.wav lokey=81 hikey=86 pitch_keycenter=84 lovel=83 hivel=127 volume=-5.14
+<region> sample=089-v082-r1.wav lokey=87 hikey=91 pitch_keycenter=89 lovel=1 hivel=82 volume=-7.31
+<region> sample=089-v127-r1.wav lokey=87 hikey=91 pitch_keycenter=89 lovel=83 hivel=127 volume=-4

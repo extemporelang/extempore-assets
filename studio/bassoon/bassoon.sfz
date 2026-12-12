@@ -1,0 +1,15 @@
+// bassoon: a bassoon, sustained
+// built from VSCO 2 Community Edition (CC0-1.0)
+// https://github.com/sgossner/VSCO-2-CE
+
+<region> sample=034-v127-r1.wav lokey=34 hikey=35 pitch_keycenter=34 volume=-7.92
+<region> sample=037-v127-r1.wav lokey=36 hikey=39 pitch_keycenter=37 volume=-10.43
+<region> sample=041-v127-r1.wav lokey=40 hikey=43 pitch_keycenter=41 volume=-11.27
+<region> sample=045-v127-r1.wav lokey=44 hikey=46 pitch_keycenter=45 volume=-11.48
+<region> sample=048-v127-r1.wav lokey=47 hikey=51 pitch_keycenter=48 volume=-12.11
+<region> sample=055-v127-r1.wav lokey=52 hikey=57 pitch_keycenter=55 volume=-10.6
+<region> sample=060-v127-r1.wav lokey=58 hikey=61 pitch_keycenter=60 volume=-12.47
+<region> sample=063-v127-r1.wav lokey=62 hikey=65 pitch_keycenter=63 volume=-12.79
+<region> sample=068-v127-r1.wav lokey=66 hikey=70 pitch_keycenter=68 volume=-13.55
+<region> sample=072-v127-r1.wav lokey=71 hikey=73 pitch_keycenter=72 volume=-13.16
+<region> sample=075-v127-r1.wav lokey=74 hikey=75 pitch_keycenter=75 volume=-13.04

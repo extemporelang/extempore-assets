@@ -1,0 +1,24 @@
+// trumpet: a trumpet, sustained
+// built from VSCO 2 Community Edition (CC0-1.0)
+// https://github.com/sgossner/VSCO-2-CE
+
+<region> sample=053-v062-r1.wav lokey=52 hikey=55 pitch_keycenter=53 lovel=1 hivel=62 volume=-5.34
+<region> sample=053-v127-r1.wav lokey=52 hikey=55 pitch_keycenter=53 lovel=63 hivel=127 volume=-6.21
+<region> sample=057-v062-r1.wav lokey=56 hikey=58 pitch_keycenter=57 lovel=1 hivel=62 volume=-7.29
+<region> sample=057-v127-r1.wav lokey=56 hikey=58 pitch_keycenter=57 lovel=63 hivel=127 volume=-5.25
+<region> sample=060-v062-r1.wav lokey=59 hikey=61 pitch_keycenter=60 lovel=1 hivel=62 volume=-8.11
+<region> sample=060-v127-r1.wav lokey=59 hikey=61 pitch_keycenter=60 lovel=63 hivel=127 volume=-7.04
+<region> sample=063-v062-r1.wav lokey=62 hikey=65 pitch_keycenter=63 lovel=1 hivel=62 volume=-11.05
+<region> sample=063-v127-r1.wav lokey=62 hikey=65 pitch_keycenter=63 lovel=63 hivel=127 volume=-7.26
+<region> sample=067-v062-r1.wav lokey=66 hikey=68 pitch_keycenter=67 lovel=1 hivel=62 volume=-12.54
+<region> sample=067-v127-r1.wav lokey=66 hikey=68 pitch_keycenter=67 lovel=63 hivel=127 volume=-9.69
+<region> sample=070-v062-r1.wav lokey=69 hikey=72 pitch_keycenter=70 lovel=1 hivel=62 volume=-9.36
+<region> sample=070-v127-r1.wav lokey=69 hikey=72 pitch_keycenter=70 lovel=63 hivel=127 volume=-9.06
+<region> sample=074-v062-r1.wav lokey=73 hikey=75 pitch_keycenter=74 lovel=1 hivel=62 volume=-7.01
+<region> sample=074-v127-r1.wav lokey=73 hikey=75 pitch_keycenter=74 lovel=63 hivel=127 volume=-11.48
+<region> sample=077-v062-r1.wav lokey=76 hikey=79 pitch_keycenter=77 lovel=1 hivel=62 volume=-10.5
+<region> sample=077-v127-r1.wav lokey=76 hikey=79 pitch_keycenter=77 lovel=63 hivel=127 volume=-12.83
+<region> sample=081-v062-r1.wav lokey=80 hikey=82 pitch_keycenter=81 lovel=1 hivel=62 volume=-10.18
+<region> sample=081-v127-r1.wav lokey=80 hikey=82 pitch_keycenter=81 lovel=63 hivel=127 volume=-11.37
+<region> sample=084-v062-r1.wav lokey=83 hikey=84 pitch_keycenter=84 lovel=1 hivel=62 volume=-9.25
+<region> sample=084-v127-r1.wav lokey=83 hikey=84 pitch_keycenter=84 lovel=63 hivel=127 volume=-11.57

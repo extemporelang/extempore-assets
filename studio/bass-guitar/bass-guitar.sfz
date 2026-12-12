@@ -1,0 +1,9 @@
+// bass-guitar: an electric bass, fingerstyle
+// built from FreePats Electric Bass YR (CC0-1.0)
+// https://github.com/freepats/electric-bass-YR
+
+<region> sample=028-v127-r1.wav lokey=26 hikey=29 pitch_keycenter=28 volume=-10.73
+<region> sample=031-v127-r1.wav lokey=30 hikey=32 pitch_keycenter=31 volume=-11.42
+<region> sample=034-v127-r1.wav lokey=33 hikey=35 pitch_keycenter=34 volume=-11.05
+<region> sample=037-v127-r1.wav lokey=36 hikey=38 pitch_keycenter=37 volume=-11.48
+<region> sample=039-v127-r1.wav lokey=39 hikey=45 pitch_keycenter=39 volume=-11.86

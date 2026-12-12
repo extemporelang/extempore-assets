@@ -1,0 +1,12 @@
+// kalimba: a kalimba from Kenya
+// built from Versilian Community Sample Library (CC0-1.0)
+// https://github.com/sgossner/VCSL
+
+<region> sample=059-v127-r1.wav lokey=59 hikey=61 pitch_keycenter=59 volume=-4
+<region> sample=063-v127-r1.wav lokey=62 hikey=64 pitch_keycenter=63 volume=-4.14 tune=7
+<region> sample=066-v127-r1.wav lokey=65 hikey=68 pitch_keycenter=66 volume=-4
+<region> sample=071-v127-r1.wav lokey=69 hikey=73 pitch_keycenter=71 volume=-6.31 tune=-21
+<region> sample=075-v127-r1.wav lokey=74 hikey=76 pitch_keycenter=75 volume=-4
+<region> sample=078-v127-r1.wav lokey=77 hikey=79 pitch_keycenter=78 volume=-5.26 tune=-43
+<region> sample=081-v127-r1.wav lokey=80 hikey=82 pitch_keycenter=81 volume=-4 tune=44
+<region> sample=083-v127-r1.wav lokey=83 hikey=84 pitch_keycenter=83 volume=-4

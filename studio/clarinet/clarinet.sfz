@@ -1,0 +1,15 @@
+// clarinet: a clarinet, sustained
+// built from VSCO 2 Community Edition (CC0-1.0)
+// https://github.com/sgossner/VSCO-2-CE
+
+<region> sample=050-v127-r1.wav lokey=50 hikey=51 pitch_keycenter=50 volume=-10.85
+<region> sample=053-v127-r1.wav lokey=52 hikey=55 pitch_keycenter=53 volume=-10.37
+<region> sample=058-v127-r1.wav lokey=56 hikey=60 pitch_keycenter=58 volume=-10.75
+<region> sample=062-v127-r1.wav lokey=61 hikey=63 pitch_keycenter=62 volume=-12.98
+<region> sample=065-v127-r1.wav lokey=64 hikey=67 pitch_keycenter=65 volume=-14.07
+<region> sample=070-v127-r1.wav lokey=68 hikey=72 pitch_keycenter=70 volume=-13.41
+<region> sample=074-v127-r1.wav lokey=73 hikey=75 pitch_keycenter=74 volume=-11.76
+<region> sample=077-v127-r1.wav lokey=76 hikey=79 pitch_keycenter=77 volume=-10.64
+<region> sample=082-v127-r1.wav lokey=80 hikey=84 pitch_keycenter=82 volume=-9.97
+<region> sample=086-v127-r1.wav lokey=85 hikey=87 pitch_keycenter=86 volume=-12.58
+<region> sample=089-v127-r1.wav lokey=88 hikey=90 pitch_keycenter=89 volume=-10.68

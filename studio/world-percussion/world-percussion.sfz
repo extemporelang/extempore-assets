@@ -1,0 +1,54 @@
+// world-percussion: cajon, bongos, conga, darbuka, shakers, tambourine, castanets, maracas and claves
+// built from FreePats World and Rare Percussion (CC0-1.0)
+// https://github.com/freepats/world-percussion
+
+<region> sample=048-101-r1.wav lokey=48 hikey=48 pitch_keycenter=48 seq_length=2 seq_position=1 volume=-0.05 loop_mode=one_shot
+<region> sample=048-101-r2.wav lokey=48 hikey=48 pitch_keycenter=48 seq_length=2 seq_position=2 volume=-0.05 loop_mode=one_shot
+<region> sample=049-217-r1.wav lokey=49 hikey=49 pitch_keycenter=49 seq_length=2 seq_position=1 volume=-0.05 loop_mode=one_shot
+<region> sample=049-217-r2.wav lokey=49 hikey=49 pitch_keycenter=49 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=050-106-r1.wav lokey=50 hikey=50 pitch_keycenter=50 seq_length=2 seq_position=1 volume=-0.05 loop_mode=one_shot
+<region> sample=050-106-r2.wav lokey=50 hikey=50 pitch_keycenter=50 seq_length=2 seq_position=2 volume=-0.05 loop_mode=one_shot
+<region> sample=051-s4-r1.wav lokey=51 hikey=51 pitch_keycenter=51 seq_length=2 seq_position=1 volume=-0.05 loop_mode=one_shot
+<region> sample=051-s4-r2.wav lokey=51 hikey=51 pitch_keycenter=51 seq_length=2 seq_position=2 volume=-0.05 loop_mode=one_shot
+<region> sample=052-s5-r1.wav lokey=52 hikey=52 pitch_keycenter=52 seq_length=2 seq_position=1 volume=-0.05 loop_mode=one_shot
+<region> sample=052-s5-r2.wav lokey=52 hikey=52 pitch_keycenter=52 seq_length=2 seq_position=2 volume=-0.05 loop_mode=one_shot
+<region> sample=053-s6-r1.wav lokey=53 hikey=53 pitch_keycenter=53 lovel=1 hivel=55 seq_length=2 seq_position=1 volume=-0.05 loop_mode=one_shot
+<region> sample=053-s6-r2.wav lokey=53 hikey=53 pitch_keycenter=53 lovel=1 hivel=55 seq_length=2 seq_position=2 volume=-0.05 loop_mode=one_shot
+<region> sample=053-s6-r1x.wav lokey=53 hikey=53 pitch_keycenter=53 lovel=56 hivel=127 seq_length=2 seq_position=1 volume=-0.05 loop_mode=one_shot
+<region> sample=053-s6-r2x.wav lokey=53 hikey=53 pitch_keycenter=53 lovel=56 hivel=127 seq_length=2 seq_position=2 volume=-0.05 loop_mode=one_shot
+<region> sample=054-slow-r1.wav lokey=54 hikey=54 pitch_keycenter=54 seq_length=2 seq_position=1 volume=-6 loop_mode=one_shot
+<region> sample=054-slow-r2.wav lokey=54 hikey=54 pitch_keycenter=54 seq_length=2 seq_position=2 volume=-6 loop_mode=one_shot
+<region> sample=055-fast-r1.wav lokey=55 hikey=55 pitch_keycenter=55 seq_length=2 seq_position=1 volume=-0.05 loop_mode=one_shot
+<region> sample=055-fast-r2.wav lokey=55 hikey=55 pitch_keycenter=55 seq_length=2 seq_position=2 volume=-0.05 loop_mode=one_shot
+<region> sample=056-soft-r1.wav lokey=56 hikey=56 pitch_keycenter=56 seq_length=2 seq_position=1 volume=-6 loop_mode=one_shot
+<region> sample=056-soft-r2.wav lokey=56 hikey=56 pitch_keycenter=56 seq_length=2 seq_position=2 volume=-12 loop_mode=one_shot
+<region> sample=057-s10-r1.wav lokey=57 hikey=57 pitch_keycenter=57 seq_length=2 seq_position=1 volume=0 loop_mode=one_shot
+<region> sample=057-s10-r2.wav lokey=57 hikey=57 pitch_keycenter=57 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=058-fast-r1.wav lokey=58 hikey=58 pitch_keycenter=58 seq_length=2 seq_position=1 volume=-0.06 loop_mode=one_shot
+<region> sample=058-fast-r2.wav lokey=58 hikey=58 pitch_keycenter=58 seq_length=2 seq_position=2 volume=-0.37 loop_mode=one_shot
+<region> sample=059-s12-r1.wav lokey=59 hikey=59 pitch_keycenter=59 seq_length=2 seq_position=1 volume=-0.05 loop_mode=one_shot
+<region> sample=059-s12-r2.wav lokey=59 hikey=59 pitch_keycenter=59 seq_length=2 seq_position=2 volume=-0.05 loop_mode=one_shot
+<region> sample=060-s13-r1.wav lokey=60 hikey=60 pitch_keycenter=60 seq_length=2 seq_position=1 volume=-0 loop_mode=one_shot
+<region> sample=060-s13-r2.wav lokey=60 hikey=60 pitch_keycenter=60 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=061-s14-r1.wav lokey=61 hikey=61 pitch_keycenter=61 seq_length=2 seq_position=1 volume=-0 loop_mode=one_shot
+<region> sample=061-s14-r2.wav lokey=61 hikey=61 pitch_keycenter=61 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=062-s15-r1.wav lokey=62 hikey=62 pitch_keycenter=62 seq_length=2 seq_position=1 volume=-0 loop_mode=one_shot
+<region> sample=062-s15-r2.wav lokey=62 hikey=62 pitch_keycenter=62 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=063-s16-r1.wav lokey=63 hikey=63 pitch_keycenter=63 seq_length=2 seq_position=1 volume=-0 loop_mode=one_shot
+<region> sample=063-s16-r2.wav lokey=63 hikey=63 pitch_keycenter=63 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=064-s17-r1.wav lokey=64 hikey=64 pitch_keycenter=64 seq_length=2 seq_position=1 volume=0 loop_mode=one_shot
+<region> sample=064-s17-r2.wav lokey=64 hikey=64 pitch_keycenter=64 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=065-s18-r1.wav lokey=65 hikey=65 pitch_keycenter=65 seq_length=2 seq_position=1 volume=-0 loop_mode=one_shot
+<region> sample=065-s18-r2.wav lokey=65 hikey=65 pitch_keycenter=65 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=066-s19-r1.wav lokey=66 hikey=66 pitch_keycenter=66 seq_length=2 seq_position=1 volume=-0 loop_mode=one_shot
+<region> sample=066-s19-r2.wav lokey=66 hikey=66 pitch_keycenter=66 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=067-s20-r1.wav lokey=67 hikey=67 pitch_keycenter=67 seq_length=2 seq_position=1 volume=-0 loop_mode=one_shot
+<region> sample=067-s20-r2.wav lokey=67 hikey=67 pitch_keycenter=67 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=068-s21-r1.wav lokey=68 hikey=68 pitch_keycenter=68 seq_length=2 seq_position=1 volume=-0 loop_mode=one_shot
+<region> sample=068-s21-r2.wav lokey=68 hikey=68 pitch_keycenter=68 seq_length=2 seq_position=2 volume=0 loop_mode=one_shot
+<region> sample=069-doom-r1.wav lokey=69 hikey=69 pitch_keycenter=69 seq_length=2 seq_position=1 volume=0 loop_mode=one_shot
+<region> sample=069-doom-r2.wav lokey=69 hikey=69 pitch_keycenter=69 seq_length=2 seq_position=2 volume=0 loop_mode=one_shot
+<region> sample=070-tak-r1.wav lokey=70 hikey=70 pitch_keycenter=70 seq_length=2 seq_position=1 volume=-0 loop_mode=one_shot
+<region> sample=070-tak-r2.wav lokey=70 hikey=70 pitch_keycenter=70 seq_length=2 seq_position=2 volume=-0 loop_mode=one_shot
+<region> sample=071-pa-r1.wav lokey=71 hikey=71 pitch_keycenter=71 seq_length=2 seq_position=1 volume=-0 loop_mode=one_shot
+<region> sample=071-pa-r2.wav lokey=71 hikey=71 pitch_keycenter=71 seq_length=2 seq_position=2 volume=0 loop_mode=one_shot

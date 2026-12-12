@@ -1,0 +1,23 @@
+// glitches: glitch percussion and robot noises
+// built from Sonic Pi samples (CC0-1.0)
+// https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples
+
+<region> sample=036-glitch-bass-g-r1.wav lokey=36 hikey=36 pitch_keycenter=36 volume=-2.3 loop_mode=one_shot
+<region> sample=037-glitch-perc1-r1.wav lokey=37 hikey=37 pitch_keycenter=37 volume=0 loop_mode=one_shot
+<region> sample=038-glitch-perc2-r1.wav lokey=38 hikey=38 pitch_keycenter=38 volume=0 loop_mode=one_shot
+<region> sample=039-glitch-perc3-r1.wav lokey=39 hikey=39 pitch_keycenter=39 volume=0 loop_mode=one_shot
+<region> sample=040-glitch-perc4-r1.wav lokey=40 hikey=40 pitch_keycenter=40 volume=0 loop_mode=one_shot
+<region> sample=041-glitch-perc5-r1.wav lokey=41 hikey=41 pitch_keycenter=41 volume=0 loop_mode=one_shot
+<region> sample=042-glitch-robot1-r1.wav lokey=42 hikey=42 pitch_keycenter=42 volume=0 loop_mode=one_shot
+<region> sample=043-glitch-robot2-r1.wav lokey=43 hikey=43 pitch_keycenter=43 volume=0 loop_mode=one_shot
+<region> sample=044-mehackit-phone1-r1.wav lokey=44 hikey=44 pitch_keycenter=44 volume=0 loop_mode=one_shot
+<region> sample=045-mehackit-phone2-r1.wav lokey=45 hikey=45 pitch_keycenter=45 volume=0 loop_mode=one_shot
+<region> sample=046-mehackit-phone3-r1.wav lokey=46 hikey=46 pitch_keycenter=46 volume=0 loop_mode=one_shot
+<region> sample=047-mehackit-phone4-r1.wav lokey=47 hikey=47 pitch_keycenter=47 volume=0 loop_mode=one_shot
+<region> sample=048-mehackit-robot1-r1.wav lokey=48 hikey=48 pitch_keycenter=48 volume=0 loop_mode=one_shot
+<region> sample=049-mehackit-robot2-r1.wav lokey=49 hikey=49 pitch_keycenter=49 volume=0 loop_mode=one_shot
+<region> sample=050-mehackit-robot3-r1.wav lokey=50 hikey=50 pitch_keycenter=50 volume=0 loop_mode=one_shot
+<region> sample=051-mehackit-robot4-r1.wav lokey=51 hikey=51 pitch_keycenter=51 volume=0 loop_mode=one_shot
+<region> sample=052-mehackit-robot5-r1.wav lokey=52 hikey=52 pitch_keycenter=52 volume=0 loop_mode=one_shot
+<region> sample=053-mehackit-robot6-r1.wav lokey=53 hikey=53 pitch_keycenter=53 volume=0 loop_mode=one_shot
+<region> sample=054-mehackit-robot7-r1.wav lokey=54 hikey=54 pitch_keycenter=54 volume=0 loop_mode=one_shot

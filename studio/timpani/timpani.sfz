@@ -1,0 +1,14 @@
+// timpani: orchestral timpani
+// built from VSCO 2 Community Edition (CC0-1.0)
+// https://github.com/sgossner/VSCO-2-CE
+
+<region> sample=042-v080-r1.wav lokey=36 hikey=44 pitch_keycenter=42 lovel=1 hivel=80 volume=-9.05
+<region> sample=042-v127-r1.wav lokey=36 hikey=44 pitch_keycenter=42 lovel=81 hivel=127 volume=-9.6
+<region> sample=046-v085-r1.wav lokey=45 hikey=47 pitch_keycenter=46 lovel=1 hivel=85 volume=-7.45
+<region> sample=046-v127-r1.wav lokey=45 hikey=47 pitch_keycenter=46 lovel=86 hivel=127 volume=-5.09
+<region> sample=049-v085-r1.wav lokey=48 hikey=50 pitch_keycenter=49 lovel=1 hivel=85 volume=-7.83
+<region> sample=049-v127-r1.wav lokey=48 hikey=50 pitch_keycenter=49 lovel=86 hivel=127 volume=-5.53
+<region> sample=052-v085-r1.wav lokey=51 hikey=53 pitch_keycenter=52 lovel=1 hivel=85 volume=-6.81
+<region> sample=052-v127-r1.wav lokey=51 hikey=53 pitch_keycenter=52 lovel=86 hivel=127 volume=-5.74
+<region> sample=054-v085-r1.wav lokey=54 hikey=60 pitch_keycenter=54 lovel=1 hivel=85 volume=-4
+<region> sample=054-v127-r1.wav lokey=54 hikey=60 pitch_keycenter=54 lovel=86 hivel=127 volume=-4.12

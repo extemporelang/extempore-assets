@@ -1,0 +1,34 @@
+// upright: an upright piano
+// built from FreePats Upright Piano KW (CC0-1.0)
+// https://github.com/freepats/upright-piano-KW
+
+<region> sample=021-v127-r1.wav lokey=21 hikey=22 pitch_keycenter=21 volume=-7.77 loop_mode=loop_continuous loop_start=226952 loop_end=310216
+<region> sample=024-v127-r1.wav lokey=23 hikey=25 pitch_keycenter=24 volume=-8.58 loop_mode=loop_continuous loop_start=306378 loop_end=424657
+<region> sample=027-v127-r1.wav lokey=26 hikey=28 pitch_keycenter=27 volume=-10.1 loop_mode=loop_continuous loop_start=345735 loop_end=461796
+<region> sample=030-v127-r1.wav lokey=29 hikey=31 pitch_keycenter=30 volume=-9.13 loop_mode=loop_continuous loop_start=240705 loop_end=351556
+<region> sample=033-v127-r1.wav lokey=32 hikey=34 pitch_keycenter=33 volume=-8.42 loop_mode=loop_continuous loop_start=332232 loop_end=442432
+<region> sample=036-v127-r1.wav lokey=35 hikey=37 pitch_keycenter=36 volume=-7.8 loop_mode=loop_continuous loop_start=256636 loop_end=376577
+<region> sample=039-v127-r1.wav lokey=38 hikey=40 pitch_keycenter=39 volume=-9.38 loop_mode=loop_continuous loop_start=288169 loop_end=398441
+<region> sample=042-v127-r1.wav lokey=41 hikey=43 pitch_keycenter=42 volume=-9.09 loop_mode=loop_continuous loop_start=250236 loop_end=393511
+<region> sample=045-v127-r1.wav lokey=44 hikey=46 pitch_keycenter=45 volume=-9.67 loop_mode=loop_continuous loop_start=240292 loop_end=361157
+<region> sample=048-v127-r1.wav lokey=47 hikey=49 pitch_keycenter=48 volume=-7.78 loop_mode=loop_continuous loop_start=196763 loop_end=307070
+<region> sample=051-v127-r1.wav lokey=50 hikey=52 pitch_keycenter=51 volume=-7.26 loop_mode=loop_continuous loop_start=162986 loop_end=240314
+<region> sample=054-v127-r1.wav lokey=53 hikey=55 pitch_keycenter=54 volume=-9.04 loop_mode=loop_continuous loop_start=194343 loop_end=265634
+<region> sample=057-v127-r1.wav lokey=56 hikey=58 pitch_keycenter=57 volume=-8.86 loop_mode=loop_continuous loop_start=120679 loop_end=186801
+<region> sample=060-v127-r1.wav lokey=59 hikey=61 pitch_keycenter=60 volume=-11.12 loop_mode=loop_continuous loop_start=199374 loop_end=354248
+<region> sample=063-v127-r1.wav lokey=62 hikey=64 pitch_keycenter=63 volume=-9.73 loop_mode=loop_continuous loop_start=151896 loop_end=217597
+<region> sample=066-v127-r1.wav lokey=65 hikey=67 pitch_keycenter=66 volume=-8.2 loop_mode=loop_continuous loop_start=138527 loop_end=185330
+<region> sample=069-v127-r1.wav lokey=68 hikey=70 pitch_keycenter=69 volume=-9.43
+<region> sample=072-v127-r1.wav lokey=71 hikey=73 pitch_keycenter=72 volume=-9.99
+<region> sample=075-v127-r1.wav lokey=74 hikey=76 pitch_keycenter=75 volume=-9.66
+<region> sample=078-v127-r1.wav lokey=77 hikey=79 pitch_keycenter=78 volume=-7.3
+<region> sample=081-v127-r1.wav lokey=80 hikey=82 pitch_keycenter=81 volume=-10.52
+<region> sample=084-v127-r1.wav lokey=83 hikey=85 pitch_keycenter=84 volume=-5.46
+<region> sample=087-v127-r1.wav lokey=86 hikey=88 pitch_keycenter=87 volume=-6.71
+<region> sample=090-v127-r1.wav lokey=89 hikey=91 pitch_keycenter=90 volume=-4
+<region> sample=093-v127-r1.wav lokey=92 hikey=94 pitch_keycenter=93 volume=-4
+<region> sample=096-v127-r1.wav lokey=95 hikey=97 pitch_keycenter=96 volume=-4
+<region> sample=099-v127-r1.wav lokey=98 hikey=100 pitch_keycenter=99 volume=-4
+<region> sample=102-v127-r1.wav lokey=101 hikey=103 pitch_keycenter=102 volume=-4
+<region> sample=105-v127-r1.wav lokey=104 hikey=106 pitch_keycenter=105 volume=-4
+<region> sample=108-v127-r1.wav lokey=107 hikey=108 pitch_keycenter=108 volume=-4

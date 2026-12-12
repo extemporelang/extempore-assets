@@ -1,0 +1,26 @@
+// vibraphone: a vibraphone, soft mallets
+// built from Versilian Community Sample Library (CC0-1.0)
+// https://github.com/sgossner/VCSL
+
+<region> sample=053-v083-r1.wav lokey=53 hikey=55 pitch_keycenter=53 lovel=1 hivel=83 volume=-7.48
+<region> sample=053-v127-r1.wav lokey=53 hikey=55 pitch_keycenter=53 lovel=84 hivel=127 volume=-10.47
+<region> sample=057-v083-r1.wav lokey=56 hikey=58 pitch_keycenter=57 lovel=1 hivel=83 volume=-10.65
+<region> sample=057-v127-r1.wav lokey=56 hikey=58 pitch_keycenter=57 lovel=84 hivel=127 volume=-9.45
+<region> sample=060-v083-r1.wav lokey=59 hikey=62 pitch_keycenter=60 lovel=1 hivel=83 volume=-16.2
+<region> sample=060-v127-r1.wav lokey=59 hikey=62 pitch_keycenter=60 lovel=84 hivel=127 volume=-11.77
+<region> sample=064-v083-r1.wav lokey=63 hikey=65 pitch_keycenter=64 lovel=1 hivel=83 volume=-14.96
+<region> sample=064-v127-r1.wav lokey=63 hikey=65 pitch_keycenter=64 lovel=84 hivel=127 volume=-14.67
+<region> sample=067-v083-r1.wav lokey=66 hikey=69 pitch_keycenter=67 lovel=1 hivel=83 volume=-13.63
+<region> sample=067-v127-r1.wav lokey=66 hikey=69 pitch_keycenter=67 lovel=84 hivel=127 volume=-14.16
+<region> sample=071-v083-r1.wav lokey=70 hikey=72 pitch_keycenter=71 lovel=1 hivel=83 volume=-15.94
+<region> sample=071-v127-r1.wav lokey=70 hikey=72 pitch_keycenter=71 lovel=84 hivel=127 volume=-13.18
+<region> sample=074-v083-r1.wav lokey=73 hikey=75 pitch_keycenter=74 lovel=1 hivel=83 volume=-14.92
+<region> sample=074-v127-r1.wav lokey=73 hikey=75 pitch_keycenter=74 lovel=84 hivel=127 volume=-13.08
+<region> sample=077-v083-r1.wav lokey=76 hikey=79 pitch_keycenter=77 lovel=1 hivel=83 volume=-14.77
+<region> sample=077-v127-r1.wav lokey=76 hikey=79 pitch_keycenter=77 lovel=84 hivel=127 volume=-14.6
+<region> sample=081-v083-r1.wav lokey=80 hikey=82 pitch_keycenter=81 lovel=1 hivel=83 volume=-13.63
+<region> sample=081-v127-r1.wav lokey=80 hikey=82 pitch_keycenter=81 lovel=84 hivel=127 volume=-13.39
+<region> sample=084-v083-r1.wav lokey=83 hikey=86 pitch_keycenter=84 lovel=1 hivel=83 volume=-13.05
+<region> sample=084-v127-r1.wav lokey=83 hikey=86 pitch_keycenter=84 lovel=84 hivel=127 volume=-12.94
+<region> sample=088-v083-r1.wav lokey=87 hikey=89 pitch_keycenter=88 lovel=1 hivel=83 volume=-13.88
+<region> sample=088-v127-r1.wav lokey=87 hikey=89 pitch_keycenter=88 lovel=84 hivel=127 volume=-14.13

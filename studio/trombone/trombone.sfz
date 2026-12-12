@@ -1,0 +1,13 @@
+// trombone: a tenor trombone, sustained
+// built from VSCO 2 Community Edition (CC0-1.0)
+// https://github.com/sgossner/VSCO-2-CE
+
+<region> sample=034-v127-r1.wav lokey=34 hikey=35 pitch_keycenter=34 volume=-5.16
+<region> sample=037-v127-r1.wav lokey=36 hikey=39 pitch_keycenter=37 volume=-6.14
+<region> sample=041-v127-r1.wav lokey=40 hikey=43 pitch_keycenter=41 volume=-7.56
+<region> sample=046-v127-r1.wav lokey=44 hikey=48 pitch_keycenter=46 volume=-4.44
+<region> sample=050-v127-r1.wav lokey=49 hikey=51 pitch_keycenter=50 volume=-9.45
+<region> sample=053-v127-r1.wav lokey=52 hikey=56 pitch_keycenter=53 volume=-9.67
+<region> sample=060-v127-r1.wav lokey=57 hikey=61 pitch_keycenter=60 volume=-8.41
+<region> sample=063-v127-r1.wav lokey=62 hikey=64 pitch_keycenter=63 volume=-12.75
+<region> sample=065-v127-r1.wav lokey=65 hikey=65 pitch_keycenter=65 volume=-10.53

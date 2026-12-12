@@ -1,0 +1,17 @@
+// flute: a concert flute, sustained with vibrato
+// built from VSCO 2 Community Edition (CC0-1.0)
+// https://github.com/sgossner/VSCO-2-CE
+
+<region> sample=060-v127-r1.wav lokey=60 hikey=62 pitch_keycenter=60 volume=-9.99
+<region> sample=064-v127-r1.wav lokey=63 hikey=66 pitch_keycenter=64 volume=-10.4
+<region> sample=069-v127-r1.wav lokey=67 hikey=70 pitch_keycenter=69 volume=-8.24
+<region> sample=072-v062-r1.wav lokey=71 hikey=74 pitch_keycenter=72 lovel=1 hivel=62 volume=-12.24
+<region> sample=072-v127-r1.wav lokey=71 hikey=74 pitch_keycenter=72 lovel=63 hivel=127 volume=-10.06
+<region> sample=076-v062-r1.wav lokey=75 hikey=78 pitch_keycenter=76 lovel=1 hivel=62 volume=-10.82
+<region> sample=076-v127-r1.wav lokey=75 hikey=78 pitch_keycenter=76 lovel=63 hivel=127 volume=-10.79
+<region> sample=081-v127-r1.wav lokey=79 hikey=82 pitch_keycenter=81 volume=-11.21
+<region> sample=084-v127-r1.wav lokey=83 hikey=86 pitch_keycenter=84 volume=-13.55
+<region> sample=088-v062-r1.wav lokey=87 hikey=90 pitch_keycenter=88 lovel=1 hivel=62 volume=-12.41
+<region> sample=088-v127-r1.wav lokey=87 hikey=90 pitch_keycenter=88 lovel=63 hivel=127 volume=-12.98
+<region> sample=093-v127-r1.wav lokey=91 hikey=94 pitch_keycenter=93 volume=-11.42
+<region> sample=096-v127-r1.wav lokey=95 hikey=96 pitch_keycenter=96 volume=-11.74

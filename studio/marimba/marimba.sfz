@@ -1,0 +1,24 @@
+// marimba: a marimba
+// built from Versilian Community Sample Library (CC0-1.0)
+// https://github.com/sgossner/VCSL
+
+<region> sample=041-v105-r1.wav lokey=41 hikey=44 pitch_keycenter=41 lovel=1 hivel=105 volume=-11.36
+<region> sample=041-v127-r1.wav lokey=41 hikey=44 pitch_keycenter=41 lovel=106 hivel=127 volume=-5.63
+<region> sample=048-v105-r1.wav lokey=45 hikey=51 pitch_keycenter=48 lovel=1 hivel=105 volume=-11.42
+<region> sample=048-v127-r1.wav lokey=45 hikey=51 pitch_keycenter=48 lovel=106 hivel=127 volume=-4.76
+<region> sample=055-v105-r1.wav lokey=52 hikey=57 pitch_keycenter=55 lovel=1 hivel=105 volume=-13.06
+<region> sample=055-v127-r1.wav lokey=52 hikey=57 pitch_keycenter=55 lovel=106 hivel=127 volume=-7.5
+<region> sample=059-v105-r1.wav lokey=58 hikey=62 pitch_keycenter=59 lovel=1 hivel=105 volume=-12
+<region> sample=059-v127-r1.wav lokey=58 hikey=62 pitch_keycenter=59 lovel=106 hivel=127 volume=-12.17
+<region> sample=065-v105-r1.wav lokey=63 hikey=68 pitch_keycenter=65 lovel=1 hivel=105 volume=-13
+<region> sample=065-v127-r1.wav lokey=63 hikey=68 pitch_keycenter=65 lovel=106 hivel=127 volume=-10.33
+<region> sample=072-v105-r1.wav lokey=69 hikey=75 pitch_keycenter=72 lovel=1 hivel=105 volume=-10.39
+<region> sample=072-v127-r1.wav lokey=69 hikey=75 pitch_keycenter=72 lovel=106 hivel=127 volume=-9.24
+<region> sample=079-v105-r1.wav lokey=76 hikey=81 pitch_keycenter=79 lovel=1 hivel=105 volume=-8.23
+<region> sample=079-v127-r1.wav lokey=76 hikey=81 pitch_keycenter=79 lovel=106 hivel=127 volume=-6.43
+<region> sample=083-v105-r1.wav lokey=82 hikey=86 pitch_keycenter=83 lovel=1 hivel=105 volume=-10.59
+<region> sample=083-v127-r1.wav lokey=82 hikey=86 pitch_keycenter=83 lovel=106 hivel=127 volume=-10.34
+<region> sample=089-v105-r1.wav lokey=87 hikey=92 pitch_keycenter=89 lovel=1 hivel=105 volume=-4
+<region> sample=089-v127-r1.wav lokey=87 hikey=92 pitch_keycenter=89 lovel=106 hivel=127 volume=-5.23
+<region> sample=096-v105-r1.wav lokey=93 hikey=97 pitch_keycenter=96 lovel=1 hivel=105 volume=-4
+<region> sample=096-v127-r1.wav lokey=93 hikey=97 pitch_keycenter=96 lovel=106 hivel=127 volume=-4

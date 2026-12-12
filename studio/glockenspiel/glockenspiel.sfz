@@ -1,0 +1,16 @@
+// glockenspiel: a glockenspiel
+// built from Versilian Community Sample Library (CC0-1.0)
+// https://github.com/sgossner/VCSL
+
+<region> sample=067-v105-r1.wav lokey=67 hikey=69 pitch_keycenter=67 lovel=1 hivel=105 volume=-4.34 tune=-14
+<region> sample=067-v127-r1.wav lokey=67 hikey=69 pitch_keycenter=67 lovel=106 hivel=127 volume=-5.03 tune=-14
+<region> sample=072-v105-r1.wav lokey=70 hikey=75 pitch_keycenter=72 lovel=1 hivel=105 volume=-4.73 tune=-14
+<region> sample=072-v127-r1.wav lokey=70 hikey=75 pitch_keycenter=72 lovel=106 hivel=127 volume=-5 tune=-14
+<region> sample=079-v105-r1.wav lokey=76 hikey=81 pitch_keycenter=79 lovel=1 hivel=105 volume=-4 tune=-14
+<region> sample=079-v127-r1.wav lokey=76 hikey=81 pitch_keycenter=79 lovel=106 hivel=127 volume=-6.77 tune=-14
+<region> sample=084-v105-r1.wav lokey=82 hikey=87 pitch_keycenter=84 lovel=1 hivel=105 volume=-4 tune=-14
+<region> sample=084-v127-r1.wav lokey=82 hikey=87 pitch_keycenter=84 lovel=106 hivel=127 volume=-5.06 tune=-14
+<region> sample=091-v063-r1.wav lokey=88 hikey=93 pitch_keycenter=91 lovel=1 hivel=63 volume=-8.78 tune=-14
+<region> sample=091-v127-r1.wav lokey=88 hikey=93 pitch_keycenter=91 lovel=64 hivel=127 volume=-4.04 tune=-14
+<region> sample=096-v105-r1.wav lokey=94 hikey=97 pitch_keycenter=96 lovel=1 hivel=105 volume=-4 tune=-14
+<region> sample=096-v127-r1.wav lokey=94 hikey=97 pitch_keycenter=96 lovel=106 hivel=127 volume=-4 tune=-14

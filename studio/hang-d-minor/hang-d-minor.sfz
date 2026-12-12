@@ -1,0 +1,13 @@
+// hang-d-minor: a hang drum tuned to D minor
+// built from FreePats Hang D minor (CC0-1.0)
+// https://github.com/freepats/hang-D-minor
+
+<region> sample=057-v127-r1.wav lokey=57 hikey=59 pitch_keycenter=57 volume=-14.55
+<region> sample=062-v127-r1.wav lokey=60 hikey=63 pitch_keycenter=62 volume=-10.78
+<region> sample=064-v127-r1.wav lokey=64 hikey=64 pitch_keycenter=64 volume=-12.07
+<region> sample=065-v127-r1.wav lokey=65 hikey=66 pitch_keycenter=65 volume=-7.79
+<region> sample=067-v127-r1.wav lokey=67 hikey=68 pitch_keycenter=67 volume=-12.65
+<region> sample=069-v127-r1.wav lokey=69 hikey=69 pitch_keycenter=69 volume=-4
+<region> sample=070-v127-r1.wav lokey=70 hikey=71 pitch_keycenter=70 volume=-4
+<region> sample=072-v127-r1.wav lokey=72 hikey=73 pitch_keycenter=72 volume=-11.81
+<region> sample=074-v127-r1.wav lokey=74 hikey=74 pitch_keycenter=74 volume=-12.27

@@ -1,0 +1,15 @@
+// horn: a French horn, sustained
+// built from VSCO 2 Community Edition (CC0-1.0)
+// https://github.com/sgossner/VSCO-2-CE
+
+<region> sample=033-v127-r1.wav lokey=33 hikey=34 pitch_keycenter=33 volume=-11.13
+<region> sample=036-v127-r1.wav lokey=35 hikey=37 pitch_keycenter=36 volume=-9.44
+<region> sample=039-v127-r1.wav lokey=38 hikey=41 pitch_keycenter=39 volume=-10.21
+<region> sample=043-v127-r1.wav lokey=42 hikey=44 pitch_keycenter=43 volume=-8.76
+<region> sample=046-v127-r1.wav lokey=45 hikey=48 pitch_keycenter=46 volume=-10.07
+<region> sample=050-v127-r1.wav lokey=49 hikey=51 pitch_keycenter=50 volume=-10.48
+<region> sample=053-v127-r1.wav lokey=52 hikey=55 pitch_keycenter=53 volume=-11.99
+<region> sample=057-v127-r1.wav lokey=56 hikey=58 pitch_keycenter=57 volume=-10.91
+<region> sample=060-v127-r1.wav lokey=59 hikey=67 pitch_keycenter=60 volume=-14.56
+<region> sample=074-v127-r1.wav lokey=68 hikey=75 pitch_keycenter=74 volume=-12.08
+<region> sample=077-v127-r1.wav lokey=76 hikey=77 pitch_keycenter=77 volume=-15.48

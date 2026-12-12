@@ -1,0 +1,22 @@
+// frame-drum: a frame drum
+// built from Versilian Community Sample Library (CC0-1.0)
+// https://github.com/sgossner/VCSL
+
+<region> sample=060-hdruml-hand-r1.wav lokey=60 hikey=60 pitch_keycenter=60 volume=-33.23 loop_mode=one_shot
+<region> sample=061-hdruml-hit-r1.wav lokey=61 hikey=61 pitch_keycenter=61 lovel=1 hivel=83 seq_length=2 seq_position=1 volume=-4.25 loop_mode=one_shot
+<region> sample=061-hdruml-hit-r2.wav lokey=61 hikey=61 pitch_keycenter=61 lovel=1 hivel=83 seq_length=2 seq_position=2 volume=-5.81 loop_mode=one_shot
+<region> sample=061-hdruml-hit-r1x.wav lokey=61 hikey=61 pitch_keycenter=61 lovel=84 hivel=127 seq_length=2 seq_position=1 volume=-5.75 loop_mode=one_shot
+<region> sample=061-hdruml-hit-r2x.wav lokey=61 hikey=61 pitch_keycenter=61 lovel=84 hivel=127 seq_length=2 seq_position=2 volume=-1.81 loop_mode=one_shot
+<region> sample=062-hdruml-hitmuted-r1.wav lokey=62 hikey=62 pitch_keycenter=62 lovel=1 hivel=83 seq_length=2 seq_position=1 volume=-7.97 loop_mode=one_shot
+<region> sample=062-hdruml-hitmuted-r2.wav lokey=62 hikey=62 pitch_keycenter=62 lovel=1 hivel=83 seq_length=2 seq_position=2 volume=-6.24 loop_mode=one_shot
+<region> sample=062-hdruml-hitmuted-r1x.wav lokey=62 hikey=62 pitch_keycenter=62 lovel=84 hivel=127 seq_length=2 seq_position=1 volume=0 loop_mode=one_shot
+<region> sample=062-hdruml-hitmuted-r2x.wav lokey=62 hikey=62 pitch_keycenter=62 lovel=84 hivel=127 seq_length=2 seq_position=2 volume=-2.85 loop_mode=one_shot
+<region> sample=063-hdrums-hand-r1.wav lokey=63 hikey=63 pitch_keycenter=63 volume=-37.72 loop_mode=one_shot
+<region> sample=064-hdrums-hit-r1.wav lokey=64 hikey=64 pitch_keycenter=64 lovel=1 hivel=83 seq_length=2 seq_position=1 volume=-18.35 loop_mode=one_shot
+<region> sample=064-hdrums-hit-r2.wav lokey=64 hikey=64 pitch_keycenter=64 lovel=1 hivel=83 seq_length=2 seq_position=2 volume=-16.39 loop_mode=one_shot
+<region> sample=064-hdrums-hit-r1x.wav lokey=64 hikey=64 pitch_keycenter=64 lovel=84 hivel=127 seq_length=2 seq_position=1 volume=-9.26 loop_mode=one_shot
+<region> sample=064-hdrums-hit-r2x.wav lokey=64 hikey=64 pitch_keycenter=64 lovel=84 hivel=127 seq_length=2 seq_position=2 volume=-9.37 loop_mode=one_shot
+<region> sample=065-hdrums-hitmuted-r1.wav lokey=65 hikey=65 pitch_keycenter=65 lovel=1 hivel=83 seq_length=2 seq_position=1 volume=-16.41 loop_mode=one_shot
+<region> sample=065-hdrums-hitmuted-r2.wav lokey=65 hikey=65 pitch_keycenter=65 lovel=1 hivel=83 seq_length=2 seq_position=2 volume=-15.84 loop_mode=one_shot
+<region> sample=065-hdrums-hitmuted-r1x.wav lokey=65 hikey=65 pitch_keycenter=65 lovel=84 hivel=127 seq_length=2 seq_position=1 volume=-9.59 loop_mode=one_shot
+<region> sample=065-hdrums-hitmuted-r2x.wav lokey=65 hikey=65 pitch_keycenter=65 lovel=84 hivel=127 seq_length=2 seq_position=2 volume=-11.66 loop_mode=one_shot

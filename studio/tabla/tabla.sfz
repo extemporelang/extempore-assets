@@ -1,0 +1,30 @@
+// tabla: tabla strokes
+// built from Sonic Pi samples (CC0-1.0)
+// https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples
+
+<region> sample=036-dhec-r1.wav lokey=36 hikey=36 pitch_keycenter=36 volume=0 loop_mode=one_shot
+<region> sample=037-ghe1-r1.wav lokey=37 hikey=37 pitch_keycenter=37 volume=0 loop_mode=one_shot
+<region> sample=038-ghe2-r1.wav lokey=38 hikey=38 pitch_keycenter=38 volume=-5.7 loop_mode=one_shot
+<region> sample=039-ghe3-r1.wav lokey=39 hikey=39 pitch_keycenter=39 volume=-3.05 loop_mode=one_shot
+<region> sample=040-ghe4-r1.wav lokey=40 hikey=40 pitch_keycenter=40 volume=-4.76 loop_mode=one_shot
+<region> sample=041-ghe5-r1.wav lokey=41 hikey=41 pitch_keycenter=41 volume=-1.79 loop_mode=one_shot
+<region> sample=042-ghe6-r1.wav lokey=42 hikey=42 pitch_keycenter=42 volume=-5.29 loop_mode=one_shot
+<region> sample=043-ghe7-r1.wav lokey=43 hikey=43 pitch_keycenter=43 volume=-4.11 loop_mode=one_shot
+<region> sample=044-ghe8-r1.wav lokey=44 hikey=44 pitch_keycenter=44 volume=-4.1 loop_mode=one_shot
+<region> sample=045-ke1-r1.wav lokey=45 hikey=45 pitch_keycenter=45 volume=-1.41 loop_mode=one_shot
+<region> sample=046-ke2-r1.wav lokey=46 hikey=46 pitch_keycenter=46 volume=-1.01 loop_mode=one_shot
+<region> sample=047-ke3-r1.wav lokey=47 hikey=47 pitch_keycenter=47 volume=0 loop_mode=one_shot
+<region> sample=048-na-r1.wav lokey=48 hikey=48 pitch_keycenter=48 volume=0 loop_mode=one_shot
+<region> sample=049-na-o-r1.wav lokey=49 hikey=49 pitch_keycenter=49 volume=0 loop_mode=one_shot
+<region> sample=050-na-s-r1.wav lokey=50 hikey=50 pitch_keycenter=50 volume=0 loop_mode=one_shot
+<region> sample=051-re-r1.wav lokey=51 hikey=51 pitch_keycenter=51 volume=0 loop_mode=one_shot
+<region> sample=052-tas1-r1.wav lokey=52 hikey=52 pitch_keycenter=52 volume=0 loop_mode=one_shot
+<region> sample=053-tas2-r1.wav lokey=53 hikey=53 pitch_keycenter=53 volume=0 loop_mode=one_shot
+<region> sample=054-tas3-r1.wav lokey=54 hikey=54 pitch_keycenter=54 volume=0 loop_mode=one_shot
+<region> sample=055-te1-r1.wav lokey=55 hikey=55 pitch_keycenter=55 volume=0 loop_mode=one_shot
+<region> sample=056-te2-r1.wav lokey=56 hikey=56 pitch_keycenter=56 volume=0 loop_mode=one_shot
+<region> sample=057-te-m-r1.wav lokey=57 hikey=57 pitch_keycenter=57 volume=0 loop_mode=one_shot
+<region> sample=058-te-ne-r1.wav lokey=58 hikey=58 pitch_keycenter=58 volume=0 loop_mode=one_shot
+<region> sample=059-tun1-r1.wav lokey=59 hikey=59 pitch_keycenter=59 volume=-2.79 loop_mode=one_shot
+<region> sample=060-tun2-r1.wav lokey=60 hikey=60 pitch_keycenter=60 volume=-3.66 loop_mode=one_shot
+<region> sample=061-tun3-r1.wav lokey=61 hikey=61 pitch_keycenter=61 volume=-2.82 loop_mode=one_shot

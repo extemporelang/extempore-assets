@@ -1,0 +1,28 @@
+// conga: a conga
+// built from Versilian Community Sample Library (CC0-1.0)
+// https://github.com/sgossner/VCSL
+
+<region> sample=060-conga-hitfm-r1.wav lokey=60 hikey=60 pitch_keycenter=60 lovel=1 hivel=83 seq_length=2 seq_position=1 volume=-7.02 loop_mode=one_shot
+<region> sample=060-conga-hitfm-r2.wav lokey=60 hikey=60 pitch_keycenter=60 lovel=1 hivel=83 seq_length=2 seq_position=2 volume=-4.89 loop_mode=one_shot
+<region> sample=060-conga-hitfm-r1x.wav lokey=60 hikey=60 pitch_keycenter=60 lovel=84 hivel=127 seq_length=2 seq_position=1 volume=-2.03 loop_mode=one_shot
+<region> sample=060-conga-hitfm-r2x.wav lokey=60 hikey=60 pitch_keycenter=60 lovel=84 hivel=127 seq_length=2 seq_position=2 volume=-1.69 loop_mode=one_shot
+<region> sample=061-conga-hitn-r1.wav lokey=61 hikey=61 pitch_keycenter=61 lovel=1 hivel=82 seq_length=2 seq_position=1 volume=-9.13 loop_mode=one_shot
+<region> sample=061-conga-hitn-r2.wav lokey=61 hikey=61 pitch_keycenter=61 lovel=1 hivel=82 seq_length=2 seq_position=2 volume=-10.33 loop_mode=one_shot
+<region> sample=061-conga-hitn-r1x.wav lokey=61 hikey=61 pitch_keycenter=61 lovel=83 hivel=127 seq_length=2 seq_position=1 volume=-4.89 loop_mode=one_shot
+<region> sample=061-conga-hitn-r2x.wav lokey=61 hikey=61 pitch_keycenter=61 lovel=83 hivel=127 seq_length=2 seq_position=2 volume=-5.44 loop_mode=one_shot
+<region> sample=062-quinto-hitfm1-r1.wav lokey=62 hikey=62 pitch_keycenter=62 lovel=1 hivel=83 seq_length=2 seq_position=1 volume=-5.55 loop_mode=one_shot
+<region> sample=062-quinto-hitfm1-r2.wav lokey=62 hikey=62 pitch_keycenter=62 lovel=1 hivel=83 seq_length=2 seq_position=2 volume=-7.18 loop_mode=one_shot
+<region> sample=062-quinto-hitfm1-r1x.wav lokey=62 hikey=62 pitch_keycenter=62 lovel=84 hivel=127 seq_length=2 seq_position=1 volume=-10.19 loop_mode=one_shot
+<region> sample=062-quinto-hitfm1-r2x.wav lokey=62 hikey=62 pitch_keycenter=62 lovel=84 hivel=127 seq_length=2 seq_position=2 volume=-9.52 loop_mode=one_shot
+<region> sample=063-quinto-hitn-r1.wav lokey=63 hikey=63 pitch_keycenter=63 lovel=1 hivel=82 seq_length=2 seq_position=1 volume=-10.21 loop_mode=one_shot
+<region> sample=063-quinto-hitn-r2.wav lokey=63 hikey=63 pitch_keycenter=63 lovel=1 hivel=82 seq_length=2 seq_position=2 volume=-7.68 loop_mode=one_shot
+<region> sample=063-quinto-hitn-r1x.wav lokey=63 hikey=63 pitch_keycenter=63 lovel=83 hivel=127 seq_length=2 seq_position=1 volume=-0.71 loop_mode=one_shot
+<region> sample=063-quinto-hitn-r2x.wav lokey=63 hikey=63 pitch_keycenter=63 lovel=83 hivel=127 seq_length=2 seq_position=2 volume=-6.5 loop_mode=one_shot
+<region> sample=064-tumba-hitfm-r1.wav lokey=64 hikey=64 pitch_keycenter=64 lovel=1 hivel=82 seq_length=2 seq_position=1 volume=-10.94 loop_mode=one_shot
+<region> sample=064-tumba-hitfm-r2.wav lokey=64 hikey=64 pitch_keycenter=64 lovel=1 hivel=82 seq_length=2 seq_position=2 volume=-12.26 loop_mode=one_shot
+<region> sample=064-tumba-hitfm-r1x.wav lokey=64 hikey=64 pitch_keycenter=64 lovel=83 hivel=127 seq_length=2 seq_position=1 volume=-1.69 loop_mode=one_shot
+<region> sample=064-tumba-hitfm-r2x.wav lokey=64 hikey=64 pitch_keycenter=64 lovel=83 hivel=127 seq_length=2 seq_position=2 volume=0 loop_mode=one_shot
+<region> sample=065-tumba-hitn-r1.wav lokey=65 hikey=65 pitch_keycenter=65 lovel=1 hivel=80 seq_length=2 seq_position=1 volume=-8.7 loop_mode=one_shot
+<region> sample=065-tumba-hitn-r2.wav lokey=65 hikey=65 pitch_keycenter=65 lovel=1 hivel=80 seq_length=2 seq_position=2 volume=-13.95 loop_mode=one_shot
+<region> sample=065-tumba-hitn-r1x.wav lokey=65 hikey=65 pitch_keycenter=65 lovel=81 hivel=127 seq_length=2 seq_position=1 volume=-11.53 loop_mode=one_shot
+<region> sample=065-tumba-hitn-r2x.wav lokey=65 hikey=65 pitch_keycenter=65 lovel=81 hivel=127 seq_length=2 seq_position=2 volume=-5.53 loop_mode=one_shot

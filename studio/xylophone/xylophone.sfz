@@ -1,0 +1,20 @@
+// xylophone: a xylophone, medium mallets
+// built from Versilian Community Sample Library (CC0-1.0)
+// https://github.com/sgossner/VCSL
+
+<region> sample=055-v083-r1.wav lokey=55 hikey=57 pitch_keycenter=55 lovel=1 hivel=83 volume=-4
+<region> sample=055-v127-r1.wav lokey=55 hikey=57 pitch_keycenter=55 lovel=84 hivel=127 volume=-4
+<region> sample=060-v083-r1.wav lokey=58 hikey=63 pitch_keycenter=60 lovel=1 hivel=83 volume=-5.21
+<region> sample=060-v127-r1.wav lokey=58 hikey=63 pitch_keycenter=60 lovel=84 hivel=127 volume=-4
+<region> sample=067-v083-r1.wav lokey=64 hikey=69 pitch_keycenter=67 lovel=1 hivel=83 volume=-8.34
+<region> sample=067-v127-r1.wav lokey=64 hikey=69 pitch_keycenter=67 lovel=84 hivel=127 volume=-8.56
+<region> sample=072-v083-r1.wav lokey=70 hikey=75 pitch_keycenter=72 lovel=1 hivel=83 volume=-10.53
+<region> sample=072-v127-r1.wav lokey=70 hikey=75 pitch_keycenter=72 lovel=84 hivel=127 volume=-7.49
+<region> sample=079-v083-r1.wav lokey=76 hikey=81 pitch_keycenter=79 lovel=1 hivel=83 volume=-4.52
+<region> sample=079-v127-r1.wav lokey=76 hikey=81 pitch_keycenter=79 lovel=84 hivel=127 volume=-4
+<region> sample=084-v083-r1.wav lokey=82 hikey=87 pitch_keycenter=84 lovel=1 hivel=83 volume=-6.44
+<region> sample=084-v127-r1.wav lokey=82 hikey=87 pitch_keycenter=84 lovel=84 hivel=127 volume=-5.63
+<region> sample=091-v083-r1.wav lokey=88 hikey=93 pitch_keycenter=91 lovel=1 hivel=83 volume=-5.59
+<region> sample=091-v127-r1.wav lokey=88 hikey=93 pitch_keycenter=91 lovel=84 hivel=127 volume=-5.32
+<region> sample=096-v083-r1.wav lokey=94 hikey=97 pitch_keycenter=96 lovel=1 hivel=83 volume=-4.01
+<region> sample=096-v127-r1.wav lokey=94 hikey=97 pitch_keycenter=96 lovel=84 hivel=127 volume=-4

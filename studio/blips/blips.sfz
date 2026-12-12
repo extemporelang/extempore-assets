@@ -1,0 +1,29 @@
+// blips: electronic blips, pings and pops
+// built from Sonic Pi samples (CC0-1.0)
+// https://github.com/sonic-pi-net/sonic-pi/tree/dev/etc/samples
+
+<region> sample=036-beep-r1.wav lokey=36 hikey=36 pitch_keycenter=36 volume=0 loop_mode=one_shot
+<region> sample=037-bell-r1.wav lokey=37 hikey=37 pitch_keycenter=37 volume=0 loop_mode=one_shot
+<region> sample=038-blip-r1.wav lokey=38 hikey=38 pitch_keycenter=38 volume=0 loop_mode=one_shot
+<region> sample=039-blip2-r1.wav lokey=39 hikey=39 pitch_keycenter=39 volume=0 loop_mode=one_shot
+<region> sample=040-blup-r1.wav lokey=40 hikey=40 pitch_keycenter=40 volume=-0.41 loop_mode=one_shot
+<region> sample=041-bong-r1.wav lokey=41 hikey=41 pitch_keycenter=41 volume=0 loop_mode=one_shot
+<region> sample=042-chime-r1.wav lokey=42 hikey=42 pitch_keycenter=42 volume=-0.42 loop_mode=one_shot
+<region> sample=043-cymbal-r1.wav lokey=43 hikey=43 pitch_keycenter=43 volume=-1.88 loop_mode=one_shot
+<region> sample=044-filt-snare-r1.wav lokey=44 hikey=44 pitch_keycenter=44 volume=0 loop_mode=one_shot
+<region> sample=045-flip-r1.wav lokey=45 hikey=45 pitch_keycenter=45 volume=0 loop_mode=one_shot
+<region> sample=046-fuzz-tom-r1.wav lokey=46 hikey=46 pitch_keycenter=46 volume=-2.87 loop_mode=one_shot
+<region> sample=047-hi-snare-r1.wav lokey=47 hikey=47 pitch_keycenter=47 volume=0 loop_mode=one_shot
+<region> sample=048-hollow-kick-r1.wav lokey=48 hikey=48 pitch_keycenter=48 volume=0 loop_mode=one_shot
+<region> sample=049-lo-snare-r1.wav lokey=49 hikey=49 pitch_keycenter=49 volume=-2.38 loop_mode=one_shot
+<region> sample=050-snare-r1.wav lokey=50 hikey=50 pitch_keycenter=50 volume=0 loop_mode=one_shot
+<region> sample=051-ping-r1.wav lokey=51 hikey=51 pitch_keycenter=51 volume=0 loop_mode=one_shot
+<region> sample=052-plip-r1.wav lokey=52 hikey=52 pitch_keycenter=52 volume=0 loop_mode=one_shot
+<region> sample=053-pop-r1.wav lokey=53 hikey=53 pitch_keycenter=53 volume=-0.95 loop_mode=one_shot
+<region> sample=054-snare-r1.wav lokey=54 hikey=54 pitch_keycenter=54 volume=0 loop_mode=one_shot
+<region> sample=055-soft-kick-r1.wav lokey=55 hikey=55 pitch_keycenter=55 volume=0 loop_mode=one_shot
+<region> sample=056-tick-r1.wav lokey=56 hikey=56 pitch_keycenter=56 volume=0 loop_mode=one_shot
+<region> sample=057-triangle-r1.wav lokey=57 hikey=57 pitch_keycenter=57 volume=0 loop_mode=one_shot
+<region> sample=058-twang-r1.wav lokey=58 hikey=58 pitch_keycenter=58 volume=0 loop_mode=one_shot
+<region> sample=059-twip-r1.wav lokey=59 hikey=59 pitch_keycenter=59 volume=0 loop_mode=one_shot
+<region> sample=060-wood-r1.wav lokey=60 hikey=60 pitch_keycenter=60 volume=0 loop_mode=one_shot

@@ -1,0 +1,22 @@
+// nylon: a nylon-string classical guitar
+// built from FreePats Spanish Classical Guitar (CC0-1.0)
+// https://github.com/freepats/spanish-classical-guitar
+
+<region> sample=031-v127-r1.wav lokey=29 hikey=32 pitch_keycenter=31 volume=-11.5 tune=-5
+<region> sample=034-v127-r1.wav lokey=33 hikey=35 pitch_keycenter=34 volume=-11.91 tune=-5
+<region> sample=037-v127-r1.wav lokey=36 hikey=38 pitch_keycenter=37 volume=-10.55 tune=-5
+<region> sample=040-v127-r1.wav lokey=39 hikey=41 pitch_keycenter=40 volume=-11.02 tune=-5
+<region> sample=043-v127-r1.wav lokey=42 hikey=45 pitch_keycenter=43 volume=-9.6 tune=-5
+<region> sample=047-v127-r1.wav lokey=46 hikey=48 pitch_keycenter=47 volume=-8.94 tune=-5
+<region> sample=050-v127-r1.wav lokey=49 hikey=51 pitch_keycenter=50 volume=-9.93 tune=-5
+<region> sample=053-v127-r1.wav lokey=52 hikey=54 pitch_keycenter=53 volume=-10.72 tune=-5
+<region> sample=056-v127-r1.wav lokey=55 hikey=57 pitch_keycenter=56 volume=-13.06 tune=-5
+<region> sample=059-v127-r1.wav lokey=58 hikey=60 pitch_keycenter=59 volume=-12.4 tune=-5
+<region> sample=062-v127-r1.wav lokey=61 hikey=63 pitch_keycenter=62 volume=-9.72 tune=-5
+<region> sample=065-v127-r1.wav lokey=64 hikey=67 pitch_keycenter=65 volume=-9.21 tune=-5
+<region> sample=069-v127-r1.wav lokey=68 hikey=70 pitch_keycenter=69 volume=-13.61 tune=-5
+<region> sample=072-v127-r1.wav lokey=71 hikey=73 pitch_keycenter=72 volume=-5.79 tune=-5
+<region> sample=075-v127-r1.wav lokey=74 hikey=76 pitch_keycenter=75 volume=-6.13 tune=-5
+<region> sample=078-v127-r1.wav lokey=77 hikey=79 pitch_keycenter=78 volume=-8.4 tune=-5
+<region> sample=081-v127-r1.wav lokey=80 hikey=82 pitch_keycenter=81 volume=-10.26 tune=-5
+<region> sample=084-v127-r1.wav lokey=83 hikey=88 pitch_keycenter=84 volume=-4 tune=-5

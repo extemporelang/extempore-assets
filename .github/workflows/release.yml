@@ -45,6 +45,7 @@ jobs:
             samples/salamander-kit
             samples/808
             samples/xmas_carol.wav
+            studio
             ir
             README.md
           )

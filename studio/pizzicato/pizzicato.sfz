@@ -1,0 +1,17 @@
+// pizzicato: a double bass, pizzicato
+// built from VSCO 2 Community Edition (CC0-1.0)
+// https://github.com/sgossner/VSCO-2-CE
+
+<region> sample=028-v062-r1.wav lokey=24 hikey=29 pitch_keycenter=28 lovel=1 hivel=62 volume=-10.5
+<region> sample=028-v127-r1.wav lokey=24 hikey=29 pitch_keycenter=28 lovel=63 hivel=127 volume=-8.97
+<region> sample=031-v062-r1.wav lokey=30 hikey=32 pitch_keycenter=31 lovel=1 hivel=62 volume=-8.78
+<region> sample=031-v127-r1.wav lokey=30 hikey=32 pitch_keycenter=31 lovel=63 hivel=127 volume=-8.05
+<region> sample=034-v062-r1.wav lokey=33 hikey=36 pitch_keycenter=34 lovel=1 hivel=62 volume=-10.75
+<region> sample=034-v127-r1.wav lokey=33 hikey=36 pitch_keycenter=34 lovel=63 hivel=127 volume=-10.77
+<region> sample=038-v127-r1.wav lokey=37 hikey=40 pitch_keycenter=38 volume=-13.74
+<region> sample=042-v127-r1.wav lokey=41 hikey=43 pitch_keycenter=42 volume=-9.69
+<region> sample=045-v127-r1.wav lokey=44 hikey=47 pitch_keycenter=45 volume=-9.65
+<region> sample=049-v127-r1.wav lokey=48 hikey=50 pitch_keycenter=49 volume=-7.69
+<region> sample=052-v127-r1.wav lokey=51 hikey=54 pitch_keycenter=52 volume=-6.52
+<region> sample=056-v127-r1.wav lokey=55 hikey=57 pitch_keycenter=56 volume=-10.67
+<region> sample=059-v127-r1.wav lokey=58 hikey=60 pitch_keycenter=59 volume=-9.89
